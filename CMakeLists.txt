@@ -124,7 +124,7 @@ set(LLVM_LINK_COMPONENTS
   AllTargetsInfos
 )
 
-add_llvm_executable(include-what-you-use
+add_llvm_tool(include-what-you-use
   iwyu.cc
   iwyu_ast_util.cc
   iwyu_cache.cc
